@@ -15,8 +15,8 @@ https://edge-vod02-hr.cvattv.com.ar:443/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"589f5b6f4afec0b3362cd6be2ab1eb36":"6d685f3151730ca6a4be7765a46d30a5"}
-#KODIPROP:inputstream.adaptive.stream_headers=referer=https://portal.app.flow.com.ar
-#KODIPROP:inputstream.adaptive.stream_headers=origin=https://portal.app.flow.com.ar
+#KODIPROP:inputstream.adaptive.stream_headers=referer=https://portal.app.flow.com.ar/
+#KODIPROP:inputstream.adaptive.stream_headers=origin=https://portal.app.flow.com.ar/
 #EXTINF:-1 tvg-id="TVPublica.ar" tvg-logo="https://i.postimg.cc/5t1Qr2mk/LEP.png" group-title="Nacional",TV Pública FHD
 https://edge-vod02-hr.cvattv.com.ar:443/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzg5MjUxMjEwIiwic2lwIjoiMTg2LjM5LjE3LjE2NyIsInBhdGgiOiIvdm9kL2M1ZWRzL3ZvZC9NTU1NMDAxMDAwMDAyNjQzNTIwMy1WaW9sZXRhX2NvbW9fVDFfRTAxL18vdm9kX2Rhc2gvIiwic2Vzc2lvbl9jZG5faWQiOiJlMzVlNDhhNWI0ZWNlNTMyIiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjEyMiIsImF1ZCI6IjEyOSIsInNvdXJjZXMiOlsxNDMsODUsMTc0LDg4XX0=.ZnPtpoIOAQM70S6kVUxf6RHm-jRTn4wxXHyUPtgCCabrIRbjryR-geOfMIvSCMKlsmyMDqdvEEFHFXvlqTeKWg==/live/c6eds/Canal7/SA_Live_dash_enc_wl/Canal7.mpd
 
